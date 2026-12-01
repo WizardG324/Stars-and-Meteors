@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 800,
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "M": "sam:mana_star",
+    "S": "minecraft:smooth_stone"
+  },
+  "pattern": [
+    " G ",
+    "SMS",
+    "SSS"
+  ],
+  "result": {
+    "id": "sam:sundial"
+  },
+  "ticks": 400
+}

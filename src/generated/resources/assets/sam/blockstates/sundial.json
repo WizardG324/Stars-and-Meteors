@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "sam:block/sundial",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "sam:block/sundial"
+    },
+    "facing=south": {
+      "model": "sam:block/sundial",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "sam:block/sundial",
+      "y": 270
+    }
+  }
+}

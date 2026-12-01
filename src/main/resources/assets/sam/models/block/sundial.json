@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/smooth_stone",
+    "stone": "minecraft:block/smooth_stone",
+    "side": "minecraft:block/smooth_stone_slab_side",
+    "dial": "sam:block/sundial_top",
+    "gold": "minecraft:block/gold_block"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2], "to": [14, 2, 14],
+      "faces": {
+        "down":  {"texture": "#stone", "cullface": "down"},
+        "up":    {"texture": "#stone"},
+        "north": {"uv": [2, 14, 14, 16], "texture": "#side"},
+        "south": {"uv": [2, 14, 14, 16], "texture": "#side"},
+        "west":  {"uv": [2, 14, 14, 16], "texture": "#side"},
+        "east":  {"uv": [2, 14, 14, 16], "texture": "#side"}
+      }
+    },
+    {
+      "from": [5, 2, 5], "to": [11, 9, 11],
+      "faces": {
+        "north": {"texture": "#stone"},
+        "south": {"texture": "#stone"},
+        "west":  {"texture": "#stone"},
+        "east":  {"texture": "#stone"}
+      }
+    },
+    {
+      "from": [1, 9, 1], "to": [15, 11, 15],
+      "faces": {
+        "down":  {"texture": "#stone"},
+        "up":    {"texture": "#dial"},
+        "north": {"uv": [1, 0, 15, 2], "texture": "#side"},
+        "south": {"uv": [1, 0, 15, 2], "texture": "#side"},
+        "west":  {"uv": [1, 0, 15, 2], "texture": "#side"},
+        "east":  {"uv": [1, 0, 15, 2], "texture": "#side"}
+      }
+    },
+    {"from": [7.5, 11, 4], "to": [8.5, 12, 12], "faces": {"up": {"texture": "#gold"}, "north": {"texture": "#gold"}, "south": {"texture": "#gold"}, "west": {"texture": "#gold"}, "east": {"texture": "#gold"}}},
+    {"from": [7.5, 12, 4], "to": [8.5, 13, 10], "faces": {"up": {"texture": "#gold"}, "north": {"texture": "#gold"}, "south": {"texture": "#gold"}, "west": {"texture": "#gold"}, "east": {"texture": "#gold"}}},
+    {"from": [7.5, 13, 4], "to": [8.5, 14, 8], "faces": {"up": {"texture": "#gold"}, "north": {"texture": "#gold"}, "south": {"texture": "#gold"}, "west": {"texture": "#gold"}, "east": {"texture": "#gold"}}},
+    {"from": [7.5, 14, 4], "to": [8.5, 15, 6], "faces": {"up": {"texture": "#gold"}, "north": {"texture": "#gold"}, "south": {"texture": "#gold"}, "west": {"texture": "#gold"}, "east": {"texture": "#gold"}}}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 600,
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:lapis_lazuli",
+    "S": "minecraft:string",
+    "X": "sam:mana_star"
+  },
+  "pattern": [
+    "  I",
+    " IS",
+    "L X"
+  ],
+  "result": {
+    "id": "sam:star_fisher"
+  },
+  "ticks": 200
+}

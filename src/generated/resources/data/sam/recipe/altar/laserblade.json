@@ -1,0 +1,17 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 1100,
+  "key": {
+    "M": "sam:meteorite_sword",
+    "S": "sam:superior_mana_star"
+  },
+  "pattern": [
+    "S",
+    "S",
+    "M"
+  ],
+  "result": {
+    "id": "sam:laserblade"
+  },
+  "ticks": 300
+}

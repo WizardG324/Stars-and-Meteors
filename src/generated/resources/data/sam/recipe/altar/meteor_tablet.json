@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 1400,
+  "key": {
+    "B": "minecraft:blackstone",
+    "C": "sam:compressed_mana_star",
+    "N": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    "BCB",
+    "CNC",
+    "BCB"
+  ],
+  "result": {
+    "id": "sam:meteor_tablet"
+  },
+  "ticks": 400
+}

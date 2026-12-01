@@ -1,0 +1,41 @@
+{
+  "variants": {
+    "aim=none,axis=x": {
+      "model": "sam:block/dense_reflecting_lens",
+      "y": 90
+    },
+    "aim=none,axis=z": {
+      "model": "sam:block/dense_reflecting_lens"
+    },
+    "aim=north_east,axis=x": {
+      "model": "sam:block/dense_reflecting_lens_aimed",
+      "y": 270
+    },
+    "aim=north_east,axis=z": {
+      "model": "sam:block/dense_reflecting_lens_aimed",
+      "y": 270
+    },
+    "aim=north_west,axis=x": {
+      "model": "sam:block/dense_reflecting_lens_aimed",
+      "y": 180
+    },
+    "aim=north_west,axis=z": {
+      "model": "sam:block/dense_reflecting_lens_aimed",
+      "y": 180
+    },
+    "aim=south_east,axis=x": {
+      "model": "sam:block/dense_reflecting_lens_aimed"
+    },
+    "aim=south_east,axis=z": {
+      "model": "sam:block/dense_reflecting_lens_aimed"
+    },
+    "aim=south_west,axis=x": {
+      "model": "sam:block/dense_reflecting_lens_aimed",
+      "y": 90
+    },
+    "aim=south_west,axis=z": {
+      "model": "sam:block/dense_reflecting_lens_aimed",
+      "y": 90
+    }
+  }
+}

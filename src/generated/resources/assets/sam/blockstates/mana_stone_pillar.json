@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "axis=x,bottom=false,top=false": {
+      "model": "sam:block/mana_stone_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,bottom=false,top=true": {
+      "model": "sam:block/mana_stone_pillar_bottom",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,bottom=true,top=false": {
+      "model": "sam:block/mana_stone_pillar_top",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,bottom=true,top=true": {
+      "model": "sam:block/mana_stone_pillar_middle",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,bottom=false,top=false": {
+      "model": "sam:block/mana_stone_pillar"
+    },
+    "axis=y,bottom=false,top=true": {
+      "model": "sam:block/mana_stone_pillar_bottom"
+    },
+    "axis=y,bottom=true,top=false": {
+      "model": "sam:block/mana_stone_pillar_top"
+    },
+    "axis=y,bottom=true,top=true": {
+      "model": "sam:block/mana_stone_pillar_middle"
+    },
+    "axis=z,bottom=false,top=false": {
+      "model": "sam:block/mana_stone_pillar",
+      "x": 90
+    },
+    "axis=z,bottom=false,top=true": {
+      "model": "sam:block/mana_stone_pillar_bottom",
+      "x": 90
+    },
+    "axis=z,bottom=true,top=false": {
+      "model": "sam:block/mana_stone_pillar_top",
+      "x": 90
+    },
+    "axis=z,bottom=true,top=true": {
+      "model": "sam:block/mana_stone_pillar_middle",
+      "x": 90
+    }
+  }
+}

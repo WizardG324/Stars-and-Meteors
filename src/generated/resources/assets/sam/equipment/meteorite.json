@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sam:meteorite"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "sam:meteorite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "sam:meteorite"
+      }
+    ]
+  }
+}

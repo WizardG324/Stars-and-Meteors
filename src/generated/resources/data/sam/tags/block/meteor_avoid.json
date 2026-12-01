@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#minecraft:planks",
+    "#minecraft:wool",
+    "#minecraft:wool_carpets",
+    "#minecraft:doors",
+    "#minecraft:slabs",
+    "#minecraft:stairs",
+    "#minecraft:fences",
+    "#minecraft:beds",
+    "#c:glass_blocks",
+    "#c:glass_panes"
+  ]
+}

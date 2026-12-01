@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 100,
+  "key": {
+    "A": "minecraft:arrow",
+    "S": "sam:shooting_star"
+  },
+  "pattern": [
+    "AAA",
+    "ASA",
+    "AAA"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sam:star_arrow"
+  },
+  "ticks": 40
+}

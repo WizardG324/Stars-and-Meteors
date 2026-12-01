@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:blackstone",
+    "C": "sam:meteorite_upgrade_smithing_template",
+    "M": "sam:meteorite_ingot",
+    "T": "sam:meteorite_ingot"
+  },
+  "pattern": [
+    "TTT",
+    "TCT",
+    "MBM"
+  ],
+  "result": {
+    "count": 2,
+    "id": "sam:meteorite_upgrade_smithing_template"
+  }
+}

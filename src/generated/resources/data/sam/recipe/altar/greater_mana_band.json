@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 600,
+  "key": {
+    "B": "sam:mana_band",
+    "C": "sam:compressed_mana_star",
+    "G": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "GCG",
+    "CBC",
+    "GCG"
+  ],
+  "result": {
+    "id": "sam:greater_mana_band"
+  },
+  "ticks": 200
+}

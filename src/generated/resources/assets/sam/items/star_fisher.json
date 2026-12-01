@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "sam:item/star_fisher"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "sam:item/star_fisher_cast"
+    },
+    "property": "minecraft:fishing_rod/cast"
+  }
+}

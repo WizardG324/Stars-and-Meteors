@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 800,
+  "key": {
+    "C": "sam:compressed_mana_star",
+    "D": "minecraft:diamond",
+    "P": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "DCD",
+    "CPC",
+    "DCD"
+  ],
+  "result": {
+    "id": "sam:unfired_reflection_lens"
+  },
+  "ticks": 400
+}

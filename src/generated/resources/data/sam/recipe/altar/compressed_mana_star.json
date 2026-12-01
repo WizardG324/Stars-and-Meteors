@@ -1,0 +1,16 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 500,
+  "key": {
+    "M": "sam:mana_star"
+  },
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "result": {
+    "id": "sam:compressed_mana_star"
+  },
+  "ticks": 200
+}

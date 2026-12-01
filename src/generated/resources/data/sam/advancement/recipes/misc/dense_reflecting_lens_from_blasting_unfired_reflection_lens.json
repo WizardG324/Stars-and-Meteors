@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sam:dense_reflecting_lens_from_blasting_unfired_reflection_lens"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_unfired_reflection_lens": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sam:unfired_reflection_lens"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_unfired_reflection_lens"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sam:dense_reflecting_lens_from_blasting_unfired_reflection_lens"
+    ]
+  }
+}

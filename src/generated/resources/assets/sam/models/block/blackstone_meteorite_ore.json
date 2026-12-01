@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "sam:block/blackstone_meteorite_ore"
+  }
+}

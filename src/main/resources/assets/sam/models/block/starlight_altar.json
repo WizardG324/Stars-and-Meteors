@@ -1,0 +1,55 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "sam:block/starlight_altar_side",
+    "side": "sam:block/starlight_altar_side",
+    "top": "sam:block/starlight_altar_top",
+    "bottom": "sam:block/starlight_altar_bottom",
+    "inlay": "sam:block/starlight_altar_inlay"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0], "to": [16, 4, 16],
+      "faces": {
+        "down":  {"texture": "#bottom", "cullface": "down"},
+        "up":    {"texture": "#top"},
+        "north": {"texture": "#side", "cullface": "north"},
+        "south": {"texture": "#side", "cullface": "south"},
+        "west":  {"texture": "#side", "cullface": "west"},
+        "east":  {"texture": "#side", "cullface": "east"}
+      }
+    },
+    {
+      "from": [3, 4, 3], "to": [13, 12, 13],
+      "faces": {
+        "north": {"texture": "#side"},
+        "south": {"texture": "#side"},
+        "west":  {"texture": "#side"},
+        "east":  {"texture": "#side"}
+      }
+    },
+    {
+      "from": [1, 12, 1], "to": [15, 15, 15],
+      "faces": {
+        "down":  {"texture": "#bottom"},
+        "up":    {"texture": "#top"},
+        "north": {"texture": "#side"},
+        "south": {"texture": "#side"},
+        "west":  {"texture": "#side"},
+        "east":  {"texture": "#side"}
+      }
+    },
+    {
+      "from": [4, 15, 4], "to": [12, 16, 12],
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "up":    {"uv": [0, 0, 16, 16], "texture": "#inlay"},
+        "north": {"uv": [0, 0, 16, 2], "texture": "#inlay"},
+        "south": {"uv": [0, 0, 16, 2], "texture": "#inlay"},
+        "west":  {"uv": [0, 0, 16, 2], "texture": "#inlay"},
+        "east":  {"uv": [0, 0, 16, 2], "texture": "#inlay"}
+      }
+    }
+  ]
+}

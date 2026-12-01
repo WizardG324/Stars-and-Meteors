@@ -1,0 +1,17 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 150,
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "S": "sam:shooting_star"
+  },
+  "pattern": [
+    "LSL",
+    "SSS",
+    "LSL"
+  ],
+  "result": {
+    "id": "sam:mana_star"
+  },
+  "ticks": 40
+}

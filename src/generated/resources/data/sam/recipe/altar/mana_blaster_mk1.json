@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 300,
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "M": "sam:mana_star",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "M  ",
+    "III",
+    "S  "
+  ],
+  "result": {
+    "id": "sam:mana_blaster_mk1"
+  },
+  "ticks": 100
+}

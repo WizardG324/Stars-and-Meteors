@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "group": "meteorite_ingot",
+  "ingredient": "sam:raw_meteorite",
+  "result": {
+    "id": "sam:meteorite_ingot"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 250,
+  "key": {
+    "A": "sam:mana_apple",
+    "G": "minecraft:glass",
+    "M": "sam:mana_star"
+  },
+  "pattern": [
+    "GMG",
+    "GAG",
+    "MGM"
+  ],
+  "result": {
+    "id": "sam:mana_potion"
+  },
+  "ticks": 80
+}

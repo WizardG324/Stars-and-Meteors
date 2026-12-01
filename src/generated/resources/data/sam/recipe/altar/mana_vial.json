@@ -1,0 +1,16 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 100,
+  "key": {
+    "G": "minecraft:glass",
+    "M": "sam:mana_star"
+  },
+  "pattern": [
+    "GMG",
+    "MGM"
+  ],
+  "result": {
+    "id": "sam:mana_vial"
+  },
+  "ticks": 60
+}

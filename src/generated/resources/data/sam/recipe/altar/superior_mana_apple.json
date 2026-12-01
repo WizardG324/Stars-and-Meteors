@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 1000,
+  "key": {
+    "A": "sam:greater_mana_apple",
+    "C": "sam:compressed_mana_star",
+    "S": "sam:superior_mana_star"
+  },
+  "pattern": [
+    "CSC",
+    "SAS",
+    "CSC"
+  ],
+  "result": {
+    "id": "sam:superior_mana_apple"
+  },
+  "ticks": 240
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "sam:block/blackstone_meteorite_ore"
+  }
+}

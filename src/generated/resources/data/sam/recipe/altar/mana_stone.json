@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 50,
+  "key": {
+    "M": "sam:mana_star",
+    "S": "minecraft:stone"
+  },
+  "pattern": [
+    "SSS",
+    "SMS",
+    "SSS"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sam:mana_stone"
+  },
+  "ticks": 10
+}

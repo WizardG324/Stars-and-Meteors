@@ -1,0 +1,19 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 650,
+  "key": {
+    "C": "sam:compressed_mana_star",
+    "I": "minecraft:iron_ingot",
+    "M": "sam:mana_star",
+    "S": "minecraft:shield"
+  },
+  "pattern": [
+    "ICI",
+    "ISI",
+    "MIM"
+  ],
+  "result": {
+    "id": "sam:mana_shield"
+  },
+  "ticks": 200
+}

@@ -1,0 +1,13 @@
+{
+  "type": "sam:altar_infusion_shapeless",
+  "charge": 100,
+  "ingredients": [
+    "sam:mana_star",
+    "minecraft:glass_bottle",
+    "sam:mana_apple"
+  ],
+  "result": {
+    "id": "sam:mana_potion"
+  },
+  "ticks": 55
+}

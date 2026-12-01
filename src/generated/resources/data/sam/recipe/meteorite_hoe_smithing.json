@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "sam:meteorite_ingot",
+  "base": "minecraft:diamond_hoe",
+  "result": {
+    "id": "sam:meteorite_hoe"
+  },
+  "template": "sam:meteorite_upgrade_smithing_template"
+}

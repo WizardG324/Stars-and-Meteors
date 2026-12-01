@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 200,
+  "key": {
+    "A": "minecraft:apple",
+    "G": "minecraft:golden_apple",
+    "M": "sam:mana_star"
+  },
+  "pattern": [
+    "MAM",
+    "AGA",
+    "MAM"
+  ],
+  "result": {
+    "id": "sam:mana_apple"
+  },
+  "ticks": 80
+}

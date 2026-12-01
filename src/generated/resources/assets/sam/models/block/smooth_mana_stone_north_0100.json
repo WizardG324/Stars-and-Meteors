@@ -1,0 +1,6 @@
+{
+  "parent": "sam:block/connected_face_north",
+  "textures": {
+    "face": "sam:block/smooth_mana_stone_0100"
+  }
+}

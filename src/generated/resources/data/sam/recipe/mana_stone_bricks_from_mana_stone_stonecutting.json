@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "sam:mana_stone",
+  "result": {
+    "id": "sam:mana_stone_bricks"
+  }
+}

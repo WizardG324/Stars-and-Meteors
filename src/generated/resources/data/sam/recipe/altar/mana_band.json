@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 400,
+  "key": {
+    "L": "minecraft:leather",
+    "M": "sam:mana_star",
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    " LM",
+    "LXL",
+    " L "
+  ],
+  "result": {
+    "id": "sam:mana_band"
+  },
+  "ticks": 120
+}

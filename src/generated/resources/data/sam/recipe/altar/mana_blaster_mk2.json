@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 600,
+  "key": {
+    "B": "sam:mana_blaster_mk1",
+    "C": "sam:compressed_mana_star",
+    "I": "sam:meteorite_ingot"
+  },
+  "pattern": [
+    "C  ",
+    "BII",
+    "I  "
+  ],
+  "result": {
+    "id": "sam:mana_blaster_mk2"
+  },
+  "ticks": 200
+}

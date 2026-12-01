@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "sam:meteorite_ingot",
+  "base": "minecraft:diamond_chestplate",
+  "result": {
+    "id": "sam:meteorite_chestplate"
+  },
+  "template": "sam:meteorite_upgrade_smithing_template"
+}

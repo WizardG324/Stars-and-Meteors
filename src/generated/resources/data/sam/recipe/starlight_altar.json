@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:stone_bricks",
+    "I": "minecraft:iron_ingot",
+    "S": "sam:shooting_star"
+  },
+  "pattern": [
+    " S ",
+    "IBI",
+    "BBB"
+  ],
+  "result": {
+    "id": "sam:starlight_altar"
+  }
+}

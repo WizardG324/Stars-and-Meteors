@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sam:block/blackstone_meteorite_ore"
+    }
+  }
+}
