@@ -5,7 +5,7 @@ GitHub page for the Stars and Meteors mod
 ### This mod aims to add a reason to stay up at night, with magic powered by falling stars, and gear forged from meteorites.
 
 
-### Be sure to report any issues to the GitHub!
+### Be sure to report any issues to the GitHub Issues page!
 
 ## Features
 
