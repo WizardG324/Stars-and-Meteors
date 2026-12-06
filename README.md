@@ -1,4 +1,4 @@
-GitHub page for the Stars and Meteors mod
+GitHub page for the [Stars and Meteors](https://www.curseforge.com/minecraft/mc-mods/stars-and-meteors) mod
 
 --------------
 
