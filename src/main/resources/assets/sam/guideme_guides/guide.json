@@ -1,0 +1,6 @@
+{
+  "item_settings": {
+    "display_name": {"translate": "sam.guide.name"},
+    "tooltip_lines": [{"translate": "sam.guide.tooltip", "color": "gray"}]
+  }
+}

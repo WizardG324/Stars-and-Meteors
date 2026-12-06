@@ -30,6 +30,8 @@ repositories {
             includeGroup "curse.maven"
         }
     }
+
+    mavenCentral()
 }
 
 base {
@@ -88,6 +90,7 @@ dependencies {
     implementation "curse.maven:ftb-library-forge-404465:9456005" // FTB Library 26.1.2.12 (needed by Teams/Chunks)
     implementation "curse.maven:ftb-teams-forge-404468:9405340"   // FTB Teams 26.1.2.5
     implementation "curse.maven:ftb-chunks-forge-314906:9374016"  // FTB Chunks 26.1.2.10
+    implementation "org.appliedenergistics:guideme:26.1.17-beta"  // GuideME (optional): the in-game guide
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

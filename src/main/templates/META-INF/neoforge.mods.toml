@@ -52,6 +52,13 @@ A mod about falling stars, meteorites, and mana
     versionRange="[29,)"
     ordering="NONE"
     side="CLIENT"
+# The guide book, with altar recipes drawn in it, when GuideME is installed
+[[dependencies.${mod_id}]]
+    modId="guideme"
+    type="optional"
+    versionRange="[26.1,)"
+    ordering="NONE"
+    side="CLIENT"
 # Meteorites won't land in FTB Chunks claims
 [[dependencies.${mod_id}]]
     modId="ftbchunks"

@@ -32,6 +32,7 @@ GitHub page for the Stars and Meteors mod
 *   JEI (shows Starlight Altar recipes with their charge, overcharge and time)
 *   FTB Chunks (meteorites land outside claims, and only the owning team can collect a Shooting Star that falls in one)
 *   Fusion (takes over Smooth Mana Stone's connected textures)
+*   GuideMe (gives guides for things that aren't clear)
 
 ## Version Support
 
@@ -39,4 +40,3 @@ GitHub page for the Stars and Meteors mod
 
 ## Coming Soon
 *   More items and blocks
-*   In-game documentation

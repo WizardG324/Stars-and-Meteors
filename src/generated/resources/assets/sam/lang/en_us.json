@@ -138,6 +138,8 @@
   "sam.configuration.sundialCooldownMultiplier": "Sundial Cooldown Multiplier",
   "sam.configuration.sundialDynamicCooldown": "Sundial Cooldown Scales with Skip",
   "sam.configuration.title": "Stars and Meteors Configs",
+  "sam.guide.name": "Stars and Meteors Guide",
+  "sam.guide.tooltip": "Notes on starlight, altars, and meteors",
   "sam.jei.altar.charge": "Charge: %s",
   "sam.jei.altar.overcharge": "+%s overcharge (past a full altar)",
   "sam.jei.altar.time": "Time: %s s",

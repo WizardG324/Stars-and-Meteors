@@ -132,6 +132,7 @@ public class ModRecipeProvider extends RecipeProvider {
         // 1400: a full altar's 1000 charge plus 400 overcharge
         altar(Map.of('B', Items.BLACKSTONE, 'C', COMPRESSED_MANA_STAR.get(), 'N', Items.NETHERITE_INGOT), METEOR_TABLET.get(), 1400, 400,
                 "BCB", "CNC", "BCB");
+        altar(Map.of('S', SHOOTING_STAR_ITEM.get(), 'C', Items.COMPASS), METEOR_COMPASS.get(), 300, 140, " S ", "SCS", " S ");
         altar(Map.of('D', Items.DIAMOND, 'C', COMPRESSED_MANA_STAR.get(), 'P', Items.GLASS_PANE), UNFIRED_REFLECTION_LENS.get(), 800, 400,
                 "DCD", "CPC", "DCD");
 

@@ -76,6 +76,8 @@ public class ModLanguageProvider extends LanguageProvider {
         add("sam.jei.altar.charge", "Charge: %s");
         add("sam.jei.altar.overcharge", "+%s overcharge (past a full altar)");
         add("sam.jei.altar.time", "Time: %s s");
+        add("sam.guide.name", "Stars and Meteors Guide");
+        add("sam.guide.tooltip", "Notes on starlight, altars, and meteors");
 
         // Blocks
         addBlock(METEORITE_ORE, "Meteorite Ore");

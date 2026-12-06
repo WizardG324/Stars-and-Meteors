@@ -1,0 +1,17 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 300,
+  "key": {
+    "C": "minecraft:compass",
+    "S": "sam:shooting_star"
+  },
+  "pattern": [
+    " S ",
+    "SCS",
+    " S "
+  ],
+  "result": {
+    "id": "sam:meteor_compass"
+  },
+  "ticks": 140
+}

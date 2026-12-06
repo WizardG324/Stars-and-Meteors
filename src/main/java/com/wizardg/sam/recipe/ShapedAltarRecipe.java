@@ -3,14 +3,20 @@ package com.wizardg.sam.recipe;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import com.wizardg.sam.SAM;
+import com.wizardg.sam.block.ModBlocks;
+import java.util.List;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.util.ExtraCodecs;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.ShapedRecipePattern;
+import net.minecraft.world.item.crafting.display.RecipeDisplay;
+import net.minecraft.world.item.crafting.display.ShapedCraftingRecipeDisplay;
+import net.minecraft.world.item.crafting.display.SlotDisplay;
 import net.minecraft.world.level.Level;
 
 // "sam:altar_infusion": a shaped `key` + `pattern` like a crafting table recipe. Smaller patterns match anywhere
@@ -34,6 +40,14 @@ public record ShapedAltarRecipe(ShapedRecipePattern pattern, ItemStackTemplate r
     @Override
     public boolean matches(CraftingInput input, Level level) {
         return pattern.matches(input);
+    }
+
+    // GuideME (and anything else reading recipe displays) finds a recipe's output through this
+    @Override
+    public List<RecipeDisplay> display() {
+        return List.of(new ShapedCraftingRecipeDisplay(pattern.width(), pattern.height(),
+                pattern.ingredients().stream().map(e -> e.map(Ingredient::display).orElse(SlotDisplay.Empty.INSTANCE)).toList(),
+                new SlotDisplay.ItemStackSlotDisplay(result), new SlotDisplay.ItemSlotDisplay(ModBlocks.STARLIGHT_ALTAR.get().asItem())));
     }
 
     @Override
