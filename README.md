@@ -42,6 +42,3 @@ GitHub page for the [Stars and Meteors](https://www.curseforge.com/minecraft/mc-
 ## Version Support
 
 *   26.1.2 - Supported!
-
-## Coming Soon
-*   More items and blocks
