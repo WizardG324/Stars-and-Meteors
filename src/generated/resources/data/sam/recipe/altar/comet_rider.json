@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 1600,
+  "key": {
+    "N": "minecraft:nether_star",
+    "P": "minecraft:phantom_membrane",
+    "S": "sam:superior_mana_star"
+  },
+  "pattern": [
+    "PSP",
+    "SNS",
+    "PSP"
+  ],
+  "result": {
+    "id": "sam:comet_rider"
+  },
+  "ticks": 240
+}

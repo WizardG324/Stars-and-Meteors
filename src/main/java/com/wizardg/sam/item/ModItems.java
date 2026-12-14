@@ -74,6 +74,10 @@ public final class ModItems {
 
     public static final DeferredItem<ManaShieldItem> MANA_SHIELD = ITEMS.registerItem("mana_shield", ManaShieldItem::new,
             p -> p.stacksTo(1).rarity(Rarity.UNCOMMON));
+    public static final DeferredItem<NightwalkersCharmItem> NIGHTWALKERS_CHARM = ITEMS.registerItem("nightwalkers_charm", NightwalkersCharmItem::new,
+            p -> p.stacksTo(1).rarity(Rarity.UNCOMMON));
+    public static final DeferredItem<CometRiderItem> COMET_RIDER = ITEMS.registerItem("comet_rider", CometRiderItem::new,
+            p -> p.stacksTo(1).rarity(Rarity.EPIC));
     public static final DeferredItem<StarArrowItem> STAR_ARROW = ITEMS.registerItem("star_arrow", StarArrowItem::new);
     public static final DeferredItem<StarFisherItem> STAR_FISHER = ITEMS.registerItem("star_fisher", StarFisherItem::new,
             p -> p.durability(256).enchantable(10).rarity(Rarity.UNCOMMON));
@@ -142,6 +146,9 @@ public final class ModItems {
         ITEMS.registerSimpleBlockItem(MANA_STONE_PILLAR);
         ITEMS.registerSimpleBlockItem(STARLIGHT_ALTAR);
         ITEMS.registerSimpleBlockItem(SUNDIAL);
+        ITEMS.registerSimpleBlockItem(STAR_CATCHER);
+        ITEMS.registerSimpleBlockItem(MOONLIT_FURNACE);
+        ITEMS.registerSimpleBlockItem(MANA_DIRT);
     }
 
     private static MutableComponent templateText(String key) {

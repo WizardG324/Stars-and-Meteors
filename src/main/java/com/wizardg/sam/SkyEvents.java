@@ -2,6 +2,7 @@ package com.wizardg.sam;
 
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import com.wizardg.sam.block.entity.StarCatcherBlockEntity;
 import com.wizardg.sam.config.ServerConfig;
 import com.wizardg.sam.entity.FallingStar;
 import com.wizardg.sam.entity.MeteorSchedule;
@@ -54,7 +55,17 @@ public class SkyEvents {
 
     static boolean star(ServerPlayer player) {
         double speed = STAR_MIN_SPEED + player.level().getRandom().nextDouble() * (STAR_MAX_SPEED - STAR_MIN_SPEED);
-        return launch(new FallingStar(SAM.FALLING_STAR.get(), player.level()), player, 8, 40, speed);
+        FallingStar star = new FallingStar(SAM.FALLING_STAR.get(), player.level());
+
+        // A Star Catcher the player owns nearby takes it instead of the random spot
+        StarCatcherBlockEntity catcher = StarCatcherBlockEntity.find(player);
+        if (catcher != null) {
+            star.setCatcher(catcher.getBlockPos());
+            SkyObject.launch(star, player.level(), catcher.getBlockPos().above(), speed);
+            return true;
+        }
+
+        return launch(star, player, 8, 40, speed);
     }
 
     // Meteorites only come from a Meteor Tablet, so this lands one right away, as far off as a tablet would, and says where

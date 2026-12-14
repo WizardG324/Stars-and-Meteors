@@ -1,0 +1,18 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 400,
+  "key": {
+    "F": "minecraft:feather",
+    "M": "sam:mana_star",
+    "P": "minecraft:phantom_membrane"
+  },
+  "pattern": [
+    "PMP",
+    "MFM",
+    "PMP"
+  ],
+  "result": {
+    "id": "sam:nightwalkers_charm"
+  },
+  "ticks": 120
+}

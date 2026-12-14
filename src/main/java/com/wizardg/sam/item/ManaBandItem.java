@@ -1,5 +1,6 @@
 package com.wizardg.sam.item;
 
+import com.wizardg.sam.entity.Comet;
 import com.wizardg.sam.mana.Mana;
 import java.util.function.Consumer;
 import net.minecraft.ChatFormatting;
@@ -24,7 +25,9 @@ public class ManaBandItem extends Item implements ICurioItem {
 
     @Override
     public void curioTick(SlotContext slot, ItemStack stack) {
-        if (slot.entity() instanceof ServerPlayer player && Mana.unlocked(player) && player.level().getGameTime() % 20 == 0) {
+        // Riding a Comet holds back all mana gain, the band's included
+        if (slot.entity() instanceof ServerPlayer player && Mana.unlocked(player) && !(player.getVehicle() instanceof Comet)
+                && player.level().getGameTime() % 20 == 0) {
             Mana.add(player, regen);
         }
     }

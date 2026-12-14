@@ -1,0 +1,17 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 100,
+  "key": {
+    "D": "minecraft:dirt",
+    "M": "sam:mana_star"
+  },
+  "pattern": [
+    " M ",
+    "MDM",
+    " M "
+  ],
+  "result": {
+    "id": "sam:mana_dirt"
+  },
+  "ticks": 40
+}

@@ -41,14 +41,16 @@ public class StarlightAltarBlock extends Block implements EntityBlock {
     private static final int DRAIN_END = 1000;
     public static final int DRAIN_RATE = 12;
 
-    // Overcharge: Dense Reflecting Lenses on Mana Stone Pillars at the four diagonals, each add 25% to the charge rate.
+    // Overcharge: Dense Reflecting Lenses on Mana Stone Pillars at the four diagonals, each add 20% to the charge rate.
     // Once charge is full they fill overcharge up to the sum of what each lens adds: FIRST_LENS_CAP, then x LENS_MULTIPLIER per lens,
-    // scaled by the moon like the charge rate and by weather
+    // scaled by the moon (CAP_FIFTHS) and by weather
     private static final int[][] LENS_SPOTS = {{3, 3}, {3, -3}, {-3, 3}, {-3, -3}};
     private static final DenseReflectingLensBlock.Aim[] LENS_AIMS = {DenseReflectingLensBlock.Aim.SOUTH_EAST,
             DenseReflectingLensBlock.Aim.NORTH_EAST, DenseReflectingLensBlock.Aim.SOUTH_WEST, DenseReflectingLensBlock.Aim.NORTH_WEST};
     public static final int LENS_COUNT = LENS_SPOTS.length;
-    private static final int FIRST_LENS_CAP = 120;
+    private static final int FIRST_LENS_CAP = 125;
+    // Moon scaling for the overcharge cap, in fifths: full 5/5 down to new 1/5 (gentler than the charge rate's tenths)
+    private static final int[] CAP_FIFTHS = {5, 4, 3, 2, 1, 2, 3, 4};
     private static final double LENS_MULTIPLIER = 1.2;
     public static final int MAX_OVERCHARGE = lensCap(LENS_SPOTS.length);
 
@@ -120,21 +122,28 @@ public class StarlightAltarBlock extends Block implements EntityBlock {
         return n;
     }
 
-    // +25% per working lens
+    // Lenses fill overcharge at a quarter of the boosted rate each, divided once so rounding doesn't make uneven steps
+    public static int overchargeFill(int boostedRate, int lenses) {
+        return Math.max(lenses, boostedRate * lenses / 4);
+    }
+
+    // +20% per working lens
     public static int boostedRate(int rate, int lenses) {
-        return rate * (4 + lenses) / 4;
+        return rate * (5 + lenses) / 5;
     }
 
     // Full moon, clear sky
     private static int lensCap(int lenses) {
         double cap = 0;
         for (int k = 0; k < lenses; k++) cap += FIRST_LENS_CAP * Math.pow(LENS_MULTIPLIER, k);
-        return (int) Math.round(cap);
+        // Never more overcharge than a full altar's charge
+        return (int) Math.min(MAX_CHARGE, Math.round(cap));
     }
 
     public static int overchargeCap(Level level, BlockPos pos, int lenses) {
         if (level.isThundering() && level.isRainingAt(pos.above())) return 0;
-        int cap = lensCap(lenses) * chargeRate(level, pos) / CHARGE_RATE[0];
+        int phase = level.environmentAttributes().getValue(EnvironmentAttributes.MOON_PHASE, pos).index();
+        int cap = lensCap(lenses) * CAP_FIFTHS[phase] / 5;
         return level.isRainingAt(pos.above()) ? cap / 2 : cap;
     }
 
@@ -188,7 +197,7 @@ public class StarlightAltarBlock extends Block implements EntityBlock {
                 int cap = overchargeCap(l, pos, lenses);
                 altar.setOverchargeCap(cap);
                 if (altar.overcharge() > cap) altar.addOvercharge(-Math.min(OVERCHARGE_DRAIN_RATE, altar.overcharge() - cap));
-                else if (altar.charge() >= MAX_CHARGE) altar.addOvercharge(Math.min(Math.max(1, rate / 4) * lenses, cap - altar.overcharge()));
+                else if (altar.charge() >= MAX_CHARGE) altar.addOvercharge(Math.min(overchargeFill(rate, lenses), cap - altar.overcharge()));
                 else altar.addCharge(rate);
             } else if (isDrainTime(l)) {
                 altar.setOverchargeCap(0);

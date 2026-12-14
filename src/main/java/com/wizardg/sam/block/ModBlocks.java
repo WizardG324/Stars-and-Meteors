@@ -1,6 +1,8 @@
 package com.wizardg.sam.block;
 
+import com.wizardg.sam.block.entity.MoonlitFurnaceBlockEntity;
 import com.wizardg.sam.block.entity.ShootingStarBlockEntity;
+import com.wizardg.sam.block.entity.StarCatcherBlockEntity;
 import com.wizardg.sam.block.entity.StarlightAltarBlockEntity;
 import com.wizardg.sam.block.entity.SundialBlockEntity;
 import net.minecraft.core.registries.Registries;
@@ -61,12 +63,30 @@ public final class ModBlocks {
     public static final DeferredBlock<SundialBlock> SUNDIAL = BLOCKS.registerBlock("sundial", SundialBlock::new,
             p -> p.mapColor(MapColor.STONE).strength(2.0f).sound(SoundType.STONE).noOcclusion().requiresCorrectToolForDrops());
 
+    public static final DeferredBlock<StarCatcherBlock> STAR_CATCHER = BLOCKS.registerBlock("star_catcher", StarCatcherBlock::new,
+            p -> p.mapColor(MapColor.COLOR_BLUE).strength(2.0f, 6.0f).sound(SoundType.STONE).noOcclusion()
+                    .requiresCorrectToolForDrops().lightLevel(s -> 4));
+
+    public static final DeferredBlock<ManaDirtBlock> MANA_DIRT = BLOCKS.registerBlock("mana_dirt", ManaDirtBlock::new,
+            p -> p.mapColor(MapColor.COLOR_PURPLE).strength(0.5f).sound(SoundType.GRAVEL).lightLevel(s -> 2));
+
+    public static final DeferredBlock<ManaFarmlandBlock> MANA_FARMLAND = BLOCKS.registerBlock("mana_farmland", ManaFarmlandBlock::new,
+            p -> p.mapColor(MapColor.COLOR_PURPLE).strength(0.6f).sound(SoundType.GRAVEL).randomTicks().lightLevel(s -> 2));
+
+    public static final DeferredBlock<MoonlitFurnaceBlock> MOONLIT_FURNACE = BLOCKS.registerBlock("moonlit_furnace", MoonlitFurnaceBlock::new,
+            p -> p.mapColor(MapColor.COLOR_BLUE).strength(3.5f).sound(SoundType.STONE).requiresCorrectToolForDrops()
+                    .lightLevel(s -> s.getValue(MoonlitFurnaceBlock.LIT) ? 13 : 0));
+
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<StarlightAltarBlockEntity>> STARLIGHT_ALTAR_BE =
             BLOCK_ENTITIES.register("starlight_altar", () -> new BlockEntityType<>(StarlightAltarBlockEntity::new, STARLIGHT_ALTAR.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SundialBlockEntity>> SUNDIAL_BE =
             BLOCK_ENTITIES.register("sundial", () -> new BlockEntityType<>(SundialBlockEntity::new, SUNDIAL.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ShootingStarBlockEntity>> SHOOTING_STAR_BE =
             BLOCK_ENTITIES.register("shooting_star", () -> new BlockEntityType<>(ShootingStarBlockEntity::new, SHOOTING_STAR.get()));
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<StarCatcherBlockEntity>> STAR_CATCHER_BE =
+            BLOCK_ENTITIES.register("star_catcher", () -> new BlockEntityType<>(StarCatcherBlockEntity::new, STAR_CATCHER.get()));
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MoonlitFurnaceBlockEntity>> MOONLIT_FURNACE_BE =
+            BLOCK_ENTITIES.register("moonlit_furnace", () -> new BlockEntityType<>(MoonlitFurnaceBlockEntity::new, MOONLIT_FURNACE.get()));
 
     // Blocks a meteorite won't land on (it moves instead, entity/MeteorCrater.safe): signs of a build or a village
     public static final TagKey<Block> METEOR_AVOID = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MODID, "meteor_avoid"));

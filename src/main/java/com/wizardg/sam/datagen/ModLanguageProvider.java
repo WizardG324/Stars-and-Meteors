@@ -17,6 +17,7 @@ public class ModLanguageProvider extends LanguageProvider {
         // General
         add("itemGroup." + MODID, "Stars and Meteors");
         add("effect.sam.mana_boost", "Mana Boost");
+        add("effect.sam.falling", "Falling");
 
         // Config screen
         add("sam.configuration.title", "Stars and Meteors Configs");
@@ -76,6 +77,9 @@ public class ModLanguageProvider extends LanguageProvider {
         add("sam.jei.altar.charge", "Charge: %s");
         add("sam.jei.altar.overcharge", "+%s overcharge (past a full altar)");
         add("sam.jei.altar.time", "Time: %s s");
+        add("sam.guide.altar.charge", "%s charge");
+        add("sam.guide.altar.overcharge", "%s overcharge");
+        add("sam.guide.altar.time", "%s s");
         add("sam.guide.name", "Stars and Meteors Guide");
         add("sam.guide.tooltip", "Notes on starlight, altars, and meteors");
 
@@ -89,6 +93,10 @@ public class ModLanguageProvider extends LanguageProvider {
         addBlock(DENSE_REFLECTING_LENS, "Dense Reflecting Lens");
         addBlock(STARLIGHT_ALTAR, "Starlight Altar");
         addBlock(SUNDIAL, "Sundial");
+        addBlock(STAR_CATCHER, "Star Catcher");
+        addBlock(MOONLIT_FURNACE, "Moonlit Furnace");
+        addBlock(MANA_DIRT, "Mana Dirt");
+        addBlock(MANA_FARMLAND, "Mana Infused Farmland");
         addBlock(SHOOTING_STAR, "Shooting Star");
 
         // Items
@@ -126,6 +134,8 @@ public class ModLanguageProvider extends LanguageProvider {
         addItem(MANA_BAND, "Mana Band");
         addItem(GREATER_MANA_BAND, "Greater Mana Band");
         addItem(MANA_SHIELD, "Mana Shield");
+        addItem(NIGHTWALKERS_CHARM, "Nightwalker's Charm");
+        addItem(COMET_RIDER, "Comet Rider");
 
         // Tooltips
         add("item.sam.meteor_tablet.desc", "Use to call down a meteorite far away on the coming night");
@@ -160,6 +170,11 @@ public class ModLanguageProvider extends LanguageProvider {
         add("item.sam.mana_band.regen", "+%s mana per second");
         add("item.sam.mana_shield.desc", "%s%% of damage taken is drawn from mana instead");
         add("item.sam.mana_shield.cooldown", "%s second cooldown after shielding");
+        add("item.sam.nightwalkers_charm.phantoms", "Phantoms ignore you and can't hurt you");
+        add("item.sam.nightwalkers_charm.speed", "+%s%% speed by day, +%s%% at night");
+        add("item.sam.comet_rider.desc", "Summons a star to ride through the sky");
+        add("item.sam.comet_rider.cost", "Costs %s mana/s moving, %s sprinting. Hovering stops mana regen");
+        add("item.sam.comet_rider.controls", "Jump to rise, Sneak to descend, use again or land to get off");
 
         // Messages (chat and above the hotbar)
         add("sam.mana.unlocked", "Your mana awakens!");
@@ -186,6 +201,7 @@ public class ModLanguageProvider extends LanguageProvider {
         addEntityType(FALLING_STAR, "Falling Star");
         addEntityType(STAR_BOLT, "Star Bolt");
         addEntityType(MANA_LASER, "Mana Laser");
+        addEntityType(COMET, "Comet");
         addEntityType(STAR_ARROW_ENTITY, "Star Arrow");
     }
 }

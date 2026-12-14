@@ -35,6 +35,10 @@ public class ModBlockLootProvider extends BlockLootSubProvider {
         dropSelf(DENSE_REFLECTING_LENS.get());
         dropSelf(STARLIGHT_ALTAR.get());
         dropSelf(SUNDIAL.get());
+        dropSelf(STAR_CATCHER.get());
+        dropSelf(MANA_DIRT.get());
+        dropOther(MANA_FARMLAND.get(), MANA_DIRT.get());
+        add(MOONLIT_FURNACE.get(), createNameableBlockEntityTable(MOONLIT_FURNACE.get()));
     }
 
     // Like a vanilla ore's drop (fortune, explosion decay) but always Raw Meteorite, even with silk touch

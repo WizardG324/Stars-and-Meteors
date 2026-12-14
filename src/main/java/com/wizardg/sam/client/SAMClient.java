@@ -2,13 +2,16 @@ package com.wizardg.sam.client;
 
 import com.wizardg.sam.block.ModBlocks;
 import com.wizardg.sam.SAM;
+import com.wizardg.sam.client.renderer.CometRenderer;
 import com.wizardg.sam.client.renderer.ManaLaserRenderer;
 import com.wizardg.sam.client.renderer.ShootingStarRenderer;
 import com.wizardg.sam.client.renderer.SpinningItemRenderer;
 import com.wizardg.sam.client.renderer.StarArrowRenderer;
+import com.wizardg.sam.client.renderer.StarCatcherRenderer;
 import com.wizardg.sam.client.renderer.StarFisherHookRenderer;
 import com.wizardg.sam.client.renderer.StarlightAltarRenderer;
 import com.wizardg.sam.client.renderer.SundialRenderer;
+import com.wizardg.sam.client.screen.StarCatcherScreen;
 import com.wizardg.sam.client.screen.StarlightAltarScreen;
 import com.wizardg.sam.client.screen.SundialScreen;
 import com.wizardg.sam.config.ClientConfig;
@@ -75,6 +78,7 @@ public class SAMClient {
     @SubscribeEvent
     static void screens(RegisterMenuScreensEvent event) {
         event.register(SAM.STARLIGHT_ALTAR_MENU.get(), StarlightAltarScreen::new);
+        event.register(SAM.STAR_CATCHER_MENU.get(), StarCatcherScreen::new);
     }
 
     @SubscribeEvent
@@ -84,9 +88,11 @@ public class SAMClient {
         event.registerEntityRenderer(SAM.STAR_ARROW_ENTITY.get(), StarArrowRenderer::new);
         event.registerEntityRenderer(SAM.STAR_BOLT.get(), ctx -> new SpinningItemRenderer<>(ctx, 0.75f, 30.0f));
         event.registerEntityRenderer(SAM.MANA_LASER.get(), ManaLaserRenderer::new);
+        event.registerEntityRenderer(SAM.COMET.get(), CometRenderer::new);
         event.registerBlockEntityRenderer(ModBlocks.SHOOTING_STAR_BE.get(), ShootingStarRenderer::new);
         event.registerBlockEntityRenderer(ModBlocks.STARLIGHT_ALTAR_BE.get(), StarlightAltarRenderer::new);
         event.registerBlockEntityRenderer(ModBlocks.SUNDIAL_BE.get(), SundialRenderer::new);
+        event.registerBlockEntityRenderer(ModBlocks.STAR_CATCHER_BE.get(), StarCatcherRenderer::new);
     }
 
     // Called from SundialBlock on the client only, so the server never loads screen classes

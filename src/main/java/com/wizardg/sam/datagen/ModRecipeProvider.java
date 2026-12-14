@@ -119,6 +119,10 @@ public class ModRecipeProvider extends RecipeProvider {
         altar(Map.of('M', MANA_STAR.get()), COMPRESSED_MANA_STAR.get(), 500, 200, "MMM", "MMM", "MMM");
         altar(Map.of('M', MANA_STAR.get(), 'C', COMPRESSED_MANA_STAR.get()), SUPERIOR_MANA_STAR.get(), 1000, 200, "CCC", "CMC", "CCC");
         altar(Map.of('G', Items.GOLD_INGOT, 'M', MANA_STAR.get(), 'S', Items.SMOOTH_STONE), SUNDIAL.get(), 800, 400, " G ", "SMS", "SSS");
+        altar(Map.of('G', Items.GOLD_INGOT, 'S', SHOOTING_STAR_ITEM.get(), 'M', MANA_STAR.get(), 'B', MANA_STONE_BRICKS.get()), STAR_CATCHER.get(), 400, 160,
+                "G G", "SMS", "BBB");
+        altar(Map.of('M', MANA_STAR.get(), 'D', Items.DIRT), MANA_DIRT.get(), 100, 40, " M ", "MDM", " M ");
+        altar(Map.of('B', MANA_STONE_BRICKS.get(), 'M', MANA_STAR.get(), 'F', Items.FURNACE), MOONLIT_FURNACE.get(), 300, 120, "BMB", "BFB", "BBB");
         altar(Map.of('M', MANA_STAR.get(), 'A', Items.APPLE, 'G', Items.GOLDEN_APPLE), MANA_APPLE.get(), 200, 80, "MAM", "AGA", "MAM");
         altar(Map.of('C', COMPRESSED_MANA_STAR.get(), 'A', MANA_APPLE.get()), GREATER_MANA_APPLE.get(), 500, 160, "CCC", "CAC", "CCC");
         altar(Map.of('C', COMPRESSED_MANA_STAR.get(), 'S', SUPERIOR_MANA_STAR.get(), 'A', GREATER_MANA_APPLE.get()), SUPERIOR_MANA_APPLE.get(), 1000, 240,
@@ -146,6 +150,10 @@ public class ModRecipeProvider extends RecipeProvider {
                 "GCG", "CBC", "GCG");
         altar(Map.of('I', Items.IRON_INGOT, 'C', COMPRESSED_MANA_STAR.get(), 'S', Items.SHIELD, 'M', MANA_STAR.get()), MANA_SHIELD.get(), 650, 200,
                 "ICI", "ISI", "MIM");
+        altar(Map.of('P', Items.PHANTOM_MEMBRANE, 'M', MANA_STAR.get(), 'F', Items.FEATHER), NIGHTWALKERS_CHARM.get(), 400, 120,
+                "PMP", "MFM", "PMP");
+        altar(Map.of('P', Items.PHANTOM_MEMBRANE, 'S', SUPERIOR_MANA_STAR.get(), 'N', Items.NETHER_STAR), COMET_RIDER.get(), 1600, 240,
+                "PSP", "SNS", "PSP");
         altar("star_arrow", Map.of('A', Items.ARROW, 'S', SHOOTING_STAR_ITEM.get()), new ItemStackTemplate(STAR_ARROW.get(), 8), 100, 40,
                 "AAA", "ASA", "AAA");
         altar(Map.of('I', Items.IRON_INGOT, 'L', Items.LAPIS_LAZULI, 'S', Items.STRING, 'X', MANA_STAR.get()), STAR_FISHER.get(), 600, 200,

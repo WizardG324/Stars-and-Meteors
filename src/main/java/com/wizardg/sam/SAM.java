@@ -4,7 +4,10 @@ import com.mojang.logging.LogUtils;
 import com.mojang.serialization.Codec;
 import com.wizardg.sam.block.ModBlocks;
 import com.wizardg.sam.block.SundialBlock;
+import com.wizardg.sam.block.entity.StarCatcherBlockEntity;
 import com.wizardg.sam.config.ServerConfig;
+import com.wizardg.sam.entity.Comet;
+import com.wizardg.sam.entity.FallingEffect;
 import com.wizardg.sam.entity.FallingStar;
 import com.wizardg.sam.entity.ManaLaser;
 import com.wizardg.sam.entity.StarArrow;
@@ -12,6 +15,7 @@ import com.wizardg.sam.entity.StarBolt;
 import com.wizardg.sam.item.ModItems;
 import com.wizardg.sam.mana.Mana;
 import com.wizardg.sam.mana.ManaBoostEffect;
+import com.wizardg.sam.menu.StarCatcherMenu;
 import com.wizardg.sam.menu.StarlightAltarMenu;
 import com.wizardg.sam.network.SundialTurnPayload;
 import com.wizardg.sam.recipe.AltarRecipe;
@@ -76,6 +80,7 @@ public class SAM {
             RECIPE_BOOK_CATEGORIES.register("altar_infusion", RecipeBookCategory::new);
 
     public static final DeferredHolder<MobEffect, ManaBoostEffect> MANA_BOOST = MOB_EFFECTS.register("mana_boost", ManaBoostEffect::new);
+    public static final DeferredHolder<MobEffect, FallingEffect> FALLING = MOB_EFFECTS.register("falling", FallingEffect::new);
 
     // Whether a meteorite pickaxe/axe/shovel smelts its drops
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Boolean>> AUTO_SMELT = DATA_COMPONENTS.registerComponentType("auto_smelt",
@@ -84,6 +89,9 @@ public class SAM {
     public static final DeferredHolder<EntityType<?>, EntityType<FallingStar>> FALLING_STAR = entity("falling_star", FallingStar::new, 0.5f);
     public static final DeferredHolder<EntityType<?>, EntityType<StarBolt>> STAR_BOLT = entity("star_bolt", StarBolt::new, 0.3f);
     public static final DeferredHolder<EntityType<?>, EntityType<ManaLaser>> MANA_LASER = entity("mana_laser", ManaLaser::new, 0.3f);
+    public static final DeferredHolder<EntityType<?>, EntityType<Comet>> COMET = ENTITIES.register("comet",
+            id -> EntityType.Builder.<Comet>of(Comet::new, MobCategory.MISC).noLootTable().sized(1.0f, 0.4f)
+                    .clientTrackingRange(10).updateInterval(1).build(ResourceKey.create(Registries.ENTITY_TYPE, id)));
 
     // Star Arrow trail (client/StarFlareParticle)
     public static final DeferredHolder<ParticleType<?>, SimpleParticleType> STAR_FLARE = PARTICLE_TYPES.register("star_flare",
@@ -95,6 +103,8 @@ public class SAM {
 
     public static final DeferredHolder<MenuType<?>, MenuType<StarlightAltarMenu>> STARLIGHT_ALTAR_MENU =
             MENUS.register("starlight_altar", () -> new MenuType<>(StarlightAltarMenu::new, FeatureFlags.VANILLA_SET));
+    public static final DeferredHolder<MenuType<?>, MenuType<StarCatcherMenu>> STAR_CATCHER_MENU =
+            MENUS.register("star_catcher", () -> new MenuType<>(StarCatcherMenu::new, FeatureFlags.VANILLA_SET));
 
     // Synced only to the player it belongs to. Not copied on death, so respawning starts full
     public static final DeferredHolder<AttachmentType<?>, AttachmentType<Mana>> MANA = ATTACHMENT_TYPES.register("mana",
@@ -138,6 +148,7 @@ public class SAM {
         ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
         ModBlocks.BLOCK_ENTITIES.register(modEventBus);
+        modEventBus.addListener(StarCatcherBlockEntity::registerCapabilities);
         ENTITIES.register(modEventBus);
         ATTACHMENT_TYPES.register(modEventBus);
         MOB_EFFECTS.register(modEventBus);

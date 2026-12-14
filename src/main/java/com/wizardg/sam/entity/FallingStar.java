@@ -4,6 +4,7 @@ import com.wizardg.sam.item.ModItems;
 import com.wizardg.sam.block.ModBlocks;
 import com.wizardg.sam.config.ServerConfig;
 import com.wizardg.sam.block.ShootingStarBlock;
+import com.wizardg.sam.block.entity.StarCatcherBlockEntity;
 import com.wizardg.sam.compat.Claims;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleOptions;
@@ -22,10 +23,18 @@ import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
+import org.jspecify.annotations.Nullable;
 
 public class FallingStar extends SkyObject {
+    // Star Catcher it was sent to (not saved: if it reloads mid-fall it just lands normally)
+    private @Nullable BlockPos catcher;
+
     public FallingStar(EntityType<? extends FallingStar> type, Level level) {
         super(type, level);
+    }
+
+    public void setCatcher(BlockPos catcher) {
+        this.catcher = catcher;
     }
 
     @Override
@@ -53,6 +62,12 @@ public class FallingStar extends SkyObject {
     // Only the team the stars fall into, can pickup the star
     @Override
     protected void impact(ServerLevel level, HitResult hit) {
+        if (catcher != null && level.getBlockEntity(catcher) instanceof StarCatcherBlockEntity c && c.catchStar()) {
+            level.sendParticles(ParticleTypes.FIREWORK, catcher.getX() + 0.5, catcher.getY() + 1, catcher.getZ() + 0.5, 20, 0.2, 0.2, 0.2, 0.1);
+            level.playSound(null, catcher, SoundEvents.AMETHYST_BLOCK_RESONATE, SoundSource.BLOCKS, 2.0f, 1.2f);
+            return;
+        }
+
         BlockPos pos = hit instanceof BlockHitResult b ? b.getBlockPos().relative(b.getDirection()) : blockPosition();
         float damage = ServerConfig.FALLING_STAR_DAMAGE.get().floatValue();
 

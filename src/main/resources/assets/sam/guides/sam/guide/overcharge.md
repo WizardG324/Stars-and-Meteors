@@ -51,16 +51,17 @@ beam of starlight runs from it into the altar. A lens that stays upright is not 
 
 ## What the lenses do
 
-* Each working lens adds **25%** to the altar's charge rate.
+* Each working lens adds **20%** to the altar's charge rate.
 * Once charge is full, every lens fills overcharge at a quarter of the charge rate per second (at least 1).
-* Overcharge stops at a cap that grows with each lens: **120 / 264 / 437 / 644** for 1 / 2 / 3 / 4 lenses.
-* That cap follows the moon the same way the charge rate does: full at a full moon, a tenth of it at a new moon.
+* Overcharge stops at a cap that grows with each lens: **125 / 275 / 455 / 671** for 1 / 2 / 3 / 4 lenses.
+* The moon scales that cap in fifths: all of it at a full moon, 4/5 when gibbous, 3/5 at a half moon, 2/5 on a
+  crescent and 1/5 at a new moon.
 * Rain at the altar halves the cap and a thunderstorm stops overcharge entirely. If the cap drops below what is
   stored, the extra drains away.
 * At dawn overcharge fades with the charge, but faster (40 per second), and it is gone after 7 AM.
 
 Infusions spend overcharge first, then charge. A recipe can start once charge and overcharge together cover its cost.
-The Meteor Tablet's 400 overcharge needs three lenses under a full moon, or all four when the moon is one phase off full.
+With all four lenses the Meteor Tablet's 400 overcharge fits under any moon from half to full.
 
 ## Making the lenses
 

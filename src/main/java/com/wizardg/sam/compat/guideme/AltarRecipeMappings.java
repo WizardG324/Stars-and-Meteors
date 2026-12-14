@@ -7,6 +7,7 @@ import com.wizardg.sam.recipe.AltarRecipe;
 import com.wizardg.sam.recipe.ShapedAltarRecipe;
 import com.wizardg.sam.recipe.ShapelessAltarRecipe;
 import guideme.compiler.tags.RecipeTypeMappingSupplier;
+import guideme.document.DefaultStyles;
 import guideme.document.block.LytBlock;
 import guideme.document.block.LytParagraph;
 import guideme.document.block.LytSlotGrid;
@@ -45,16 +46,20 @@ public class AltarRecipeMappings implements RecipeTypeMappingSupplier {
         int overcharge = recipe.charge() - charge;
 
         String seconds = recipe.ticks() % 20 == 0 ? String.valueOf(recipe.ticks() / 20) : String.valueOf(recipe.ticks() / 20f);
-        String line = Component.translatable("sam.jei.altar.charge", charge).getString()
-                + (overcharge > 0 ? " + " + Component.translatable("sam.jei.altar.overcharge", overcharge).getString() : "")
-                + "   " + Component.translatable("sam.jei.altar.time", seconds).getString();
+        String line = Component.translatable("sam.guide.altar.charge", charge).getString()
+                + (overcharge > 0 ? " + " + Component.translatable("sam.guide.altar.overcharge", overcharge).getString() : "")
+                + " \u00B7 " + Component.translatable("sam.guide.altar.time", seconds).getString();
+
+        // The default body style is light text, unreadable on the recipe box's light panel
+        LytParagraph info = LytParagraph.of(line);
+        info.setStyle(DefaultStyles.CRAFTING_RECIPE_TYPE);
 
         return LytStandardRecipeBox.builder()
                 .icon(ModBlocks.STARLIGHT_ALTAR.get())
                 .title(ModBlocks.STARLIGHT_ALTAR.get().getName().getString())
                 .input(grid)
                 .output(recipe.result())
-                .addBottom(LytParagraph.of(line))
+                .addBottom(info)
                 .build(holder);
     }
 }

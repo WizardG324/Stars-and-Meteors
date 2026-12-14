@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,lit=false": {
+      "model": "sam:block/moonlit_furnace",
+      "y": 90
+    },
+    "facing=east,lit=true": {
+      "model": "sam:block/moonlit_furnace_on",
+      "y": 90
+    },
+    "facing=north,lit=false": {
+      "model": "sam:block/moonlit_furnace"
+    },
+    "facing=north,lit=true": {
+      "model": "sam:block/moonlit_furnace_on"
+    },
+    "facing=south,lit=false": {
+      "model": "sam:block/moonlit_furnace",
+      "y": 180
+    },
+    "facing=south,lit=true": {
+      "model": "sam:block/moonlit_furnace_on",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "sam:block/moonlit_furnace",
+      "y": 270
+    },
+    "facing=west,lit=true": {
+      "model": "sam:block/moonlit_furnace_on",
+      "y": 270
+    }
+  }
+}

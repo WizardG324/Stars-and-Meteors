@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_farmland",
+  "textures": {
+    "dirt": "sam:block/mana_dirt",
+    "top": "sam:block/mana_farmland"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "sam:altar_infusion",
+  "charge": 400,
+  "key": {
+    "B": "sam:mana_stone_bricks",
+    "G": "minecraft:gold_ingot",
+    "M": "sam:mana_star",
+    "S": "sam:shooting_star"
+  },
+  "pattern": [
+    "G G",
+    "SMS",
+    "BBB"
+  ],
+  "result": {
+    "id": "sam:star_catcher"
+  },
+  "ticks": 160
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "sam:block/star_catcher"
+    }
+  }
+}

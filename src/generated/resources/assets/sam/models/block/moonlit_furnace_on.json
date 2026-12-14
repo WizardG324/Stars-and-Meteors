@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "sam:block/moonlit_furnace_front_on",
+    "side": "sam:block/moonlit_furnace_side",
+    "top": "sam:block/moonlit_furnace_top"
+  }
+}

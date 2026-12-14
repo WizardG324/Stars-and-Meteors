@@ -16,6 +16,7 @@ import net.minecraft.client.data.models.model.ModelTemplate;
 import net.minecraft.client.data.models.model.ModelTemplates;
 import net.minecraft.client.data.models.model.TextureMapping;
 import net.minecraft.client.data.models.model.TextureSlot;
+import net.minecraft.client.data.models.model.TexturedModel;
 import net.minecraft.client.renderer.item.properties.numeric.CompassAngle;
 import net.minecraft.client.renderer.item.properties.numeric.CompassAngleState;
 import net.minecraft.core.Direction;
@@ -46,10 +47,17 @@ public class ModModelProvider extends ModelProvider {
         connectedTexture(blocks, SMOOTH_MANA_STONE.get());
         blocks.createTrivialCube(MANA_STONE_BRICKS.get());
         blocks.blockStateOutput.accept(createSimpleBlock(STARLIGHT_ALTAR.get(), plainVariant(model("starlight_altar"))));
+        blocks.blockStateOutput.accept(createSimpleBlock(STAR_CATCHER.get(), plainVariant(model("star_catcher"))));
+        blocks.registerSimpleItemModel(STAR_CATCHER.get(), model("star_catcher"));
         blocks.registerSimpleItemModel(STARLIGHT_ALTAR.get(), model("starlight_altar"));
         blocks.blockStateOutput.accept(MultiVariantGenerator.dispatch(SUNDIAL.get(), plainVariant(model("sundial")))
                 .with(ROTATION_HORIZONTAL_FACING));
         blocks.registerSimpleItemModel(SUNDIAL.get(), model("sundial"));
+        blocks.createFurnace(MOONLIT_FURNACE.get(), TexturedModel.ORIENTABLE_ONLY_TOP);
+        blocks.createTrivialCube(MANA_DIRT.get());
+        blocks.blockStateOutput.accept(createSimpleBlock(MANA_FARMLAND.get(), plainVariant(ModelTemplates.FARMLAND.create(MANA_FARMLAND.get(),
+                new TextureMapping().put(TextureSlot.DIRT, TextureMapping.getBlockTexture(MANA_DIRT.get()))
+                        .put(TextureSlot.TOP, TextureMapping.getBlockTexture(MANA_FARMLAND.get())), blocks.modelOutput))));
 
         // TOP/BOTTOM say whether the column goes on past this block, so one with only TOP is the column's base
         blocks.blockStateOutput.accept(MultiVariantGenerator.dispatch(MANA_STONE_PILLAR.get())
@@ -92,6 +100,8 @@ public class ModModelProvider extends ModelProvider {
         items.generateFlatItem(MANA_BAND.get(), ModelTemplates.FLAT_ITEM);
         items.generateFlatItem(GREATER_MANA_BAND.get(), ModelTemplates.FLAT_ITEM);
         items.generateFlatItem(MANA_SHIELD.get(), ModelTemplates.FLAT_ITEM);
+        items.generateFlatItem(NIGHTWALKERS_CHARM.get(), ModelTemplates.FLAT_ITEM);
+        items.generateFlatItem(COMET_RIDER.get(), ModelTemplates.FLAT_ITEM);
         items.generateFlatItem(STAR_ARROW.get(), ModelTemplates.FLAT_ITEM);
         items.generateFishingRod(STAR_FISHER.get());
         items.generateFlatItem(RAW_METEORITE.get(), ModelTemplates.FLAT_ITEM);
